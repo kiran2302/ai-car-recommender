@@ -1,0 +1,401 @@
+id,brand,model,year,price,fuel_type,body_type,transmission,mileage,seats,horsepower,safety_rating,city_mpg,highway_mpg,use_case,image_url
+1,Ford,Mustang,2021,65332,Diesel,Hatchback,Manual,30226,8,332,4.0,33,39,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+2,Maserati,Quattroporte,2021,73910,Gasoline,Truck,Automatic,19783,4,384,4.7,39,46,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+3,Honda,Pilot,2024,34761,Electric,Coupe,Automatic,107452,4,253,4.8,119,142,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+4,Porsche,Cayenne,2019,90812,Gasoline,Sedan,Automatic,119134,2,633,4.0,35,42,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+5,Tesla,Model X,2024,67216,Electric,Coupe,Automatic,6700,2,519,4.7,125,150,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+6,Honda,CR-V,2016,43424,Diesel,Truck,Automatic,146825,4,345,4.9,15,18,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+7,Hyundai,Ioniq 5,2015,31886,Gasoline,Hatchback,Manual,127986,5,383,4.0,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+8,Maserati,Ghibli,2024,99966,Diesel,Coupe,Automatic,137074,4,250,4.1,15,18,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+9,Toyota,RAV4,2022,58322,Hybrid,Hatchback,Automatic,144507,5,169,4.5,53,63,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+10,Ford,Explorer,2018,56746,Gasoline,SUV,Manual,120902,7,423,4.0,32,38,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+11,Mercedes-Benz,C-Class,2020,103092,Gasoline,Truck,Automatic,48564,5,135,3.9,37,44,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+12,Tesla,Model 3,2024,68422,Electric,SUV,Automatic,68130,8,498,5.0,112,134,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+13,Toyota,Corolla,2016,81390,Electric,Truck,Manual,66838,5,372,4.3,118,141,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+14,Mercedes-Benz,C-Class,2018,111442,Electric,Sedan,Automatic,62932,5,325,4.4,112,134,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+15,Tesla,Model X,2023,96764,Electric,SUV,Automatic,111058,8,366,4.7,122,146,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+16,Toyota,Highlander,2023,69335,Diesel,Wagon,Manual,99631,8,288,4.6,41,49,Performance,https://www.usnews.com/object/image/0000018c-5f1d-dc6c-aded-ffbdeb930000/https-cars-dms-usnews-com-static-uploads-images-auto-custom-15134-original-2023-toyota-highlander-angular-front-1.jpg?update-time=1690219870000&size=responsiveGallery
+17,Hyundai,Ioniq 5,2015,44064,Gasoline,Hatchback,Automatic,28505,2,182,4.1,30,36,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+18,Mercedes-Benz,GLE,2021,50356,Gasoline,Hatchback,Automatic,23444,8,499,4.9,22,26,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+19,Tesla,Model 3,2015,106395,Electric,Truck,Automatic,17610,5,489,4.6,114,136,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+20,Ford,Bronco,2017,58549,Diesel,Truck,Manual,80148,5,204,4.7,23,27,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+21,BMW,M8,2019,96467,Hybrid,Wagon,Manual,121781,2,179,4.0,32,38,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+22,Mercedes-Benz,E-Class,2020,91026,Hybrid,SUV,Automatic,101656,5,264,4.3,58,69,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+23,Honda,Ridgeline,2017,42402,Gasoline,SUV,Manual,51699,5,152,4.8,17,20,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+24,Mercedes-Benz,C-Class,2023,92033,Diesel,Coupe,Automatic,108833,2,359,4.4,23,27,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+25,Tesla,Model X,2015,57050,Electric,Coupe,Manual,46425,4,584,4.1,135,162,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+26,Honda,Civic,2020,87130,Electric,Sedan,Manual,75484,2,277,4.9,104,124,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+27,Toyota,Tacoma,2021,70978,Gasoline,Sedan,Automatic,62721,4,484,4.9,32,38,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+28,Tesla,Model X,2024,81685,Electric,SUV,Manual,106054,7,404,4.1,135,162,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+29,Honda,Accord,2020,64197,Hybrid,SUV,Automatic,38070,8,410,3.9,58,69,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+30,Toyota,Corolla,2015,81344,Electric,Coupe,Manual,55418,4,487,4.4,119,142,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+31,Toyota,Camry,2018,44481,Hybrid,Sedan,Manual,64904,7,393,4.4,59,70,Performance,https://s3.amazonaws.com/communicate.darwill.com/Image+Uploads/Toyota+Images/2023-toyota-camry-performance-2.JPG
+32,BMW,X3,2023,73239,Electric,Truck,Automatic,79620,4,296,4.2,105,126,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+33,Volkswagen,Atlas,2021,53779,Diesel,Wagon,Manual,122222,8,319,4.6,29,34,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+34,Honda,Accord,2021,67995,Gasoline,Coupe,Manual,137474,4,499,4.8,22,26,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+35,Hyundai,Elantra,2017,62144,Hybrid,Sedan,Automatic,15408,7,252,4.8,47,56,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+36,Volkswagen,Golf,2017,34050,Gasoline,Wagon,Manual,14653,2,406,4.3,43,51,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+37,Volkswagen,ID.4,2016,15054,Hybrid,Sedan,Automatic,97431,7,493,4.5,60,72,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+38,Toyota,Tacoma,2016,39315,Hybrid,Wagon,Manual,116880,5,413,4.1,48,57,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+39,Audi,Q5,2020,61243,Electric,Wagon,Automatic,129925,8,425,4.5,119,142,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+40,Kia,Sportage,2021,46115,Diesel,Hatchback,Automatic,112699,8,433,4.3,41,49,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+41,Toyota,Supra,2015,77561,Hybrid,SUV,Manual,134894,7,488,4.8,40,48,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+42,Audi,A6,2019,45356,Diesel,Coupe,Automatic,129055,4,579,4.6,27,32,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+43,Audi,Q5,2020,103251,Electric,Coupe,Manual,103426,4,453,4.0,134,160,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+44,Ford,Explorer,2023,67451,Diesel,SUV,Automatic,119787,8,228,4.3,40,48,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+45,Ford,F-150,2024,45884,Diesel,Sedan,Manual,99550,7,212,4.2,33,39,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+46,Volkswagen,Jetta,2023,48911,Hybrid,Hatchback,Automatic,147966,7,314,3.8,44,52,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+47,Honda,Civic,2018,70386,Diesel,Coupe,Automatic,144465,4,490,3.8,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+48,BMW,3 Series,2017,108477,Electric,SUV,Automatic,132605,5,448,4.8,116,139,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+49,Honda,Ridgeline,2023,30106,Gasoline,SUV,Automatic,85156,5,382,4.5,29,34,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+50,Mercedes-Benz,GLC,2020,49394,Gasoline,Wagon,Manual,130725,7,436,4.3,23,27,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+51,Hyundai,Elantra,2016,76933,Diesel,SUV,Automatic,71061,7,476,4.9,39,46,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+52,Toyota,Tacoma,2019,72786,Diesel,Truck,Automatic,35532,4,216,4.4,41,49,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+53,Tesla,Model S,2017,64449,Electric,Truck,Manual,105420,5,145,3.8,140,168,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+54,Maserati,Quattroporte,2021,101609,Electric,Sedan,Automatic,148600,4,408,4.3,140,168,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+55,Porsche,911,2020,107586,Gasoline,SUV,Automatic,91766,5,455,4.7,36,43,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+56,Ford,Mustang,2020,50923,Electric,SUV,Automatic,44679,8,434,4.5,137,164,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+57,Audi,Q7,2022,107645,Electric,Truck,Manual,53096,2,397,5.0,111,133,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+58,Ford,Ranger,2016,16286,Gasoline,Coupe,Manual,137977,2,341,4.1,22,26,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+59,Tesla,Model 3,2018,121066,Electric,Truck,Automatic,27559,5,352,4.1,139,166,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+60,Maserati,Quattroporte,2022,79897,Electric,Wagon,Automatic,76761,4,289,4.4,112,134,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+61,Tesla,Model 3,2015,75093,Electric,Wagon,Manual,124701,5,238,4.4,115,138,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+62,Audi,e-tron,2020,97095,Diesel,Wagon,Manual,61964,4,316,4.1,34,40,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+63,BMW,X3,2016,75016,Diesel,Truck,Automatic,143608,2,335,4.6,35,42,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+64,Mercedes-Benz,C-Class,2015,88533,Hybrid,Hatchback,Manual,133560,4,373,4.0,54,64,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+65,Audi,A4,2017,105044,Electric,Hatchback,Manual,84698,4,301,4.3,126,151,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+66,Hyundai,Sonata,2021,20304,Gasoline,Wagon,Automatic,97971,7,318,4.5,22,26,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+67,Mercedes-Benz,GLC,2024,54858,Hybrid,Wagon,Automatic,7275,2,376,4.1,54,64,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+68,BMW,M8,2015,41927,Diesel,Coupe,Manual,116590,2,524,4.3,34,40,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+69,Tesla,Model S,2017,101063,Electric,Hatchback,Automatic,87358,4,165,5.0,132,158,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+70,Ford,Escape,2024,37327,Hybrid,Sedan,Manual,19984,5,458,4.2,51,61,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+71,Ford,Explorer,2020,43977,Electric,Wagon,Automatic,128938,7,184,3.8,121,145,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+72,Volkswagen,Jetta,2024,70466,Electric,Hatchback,Automatic,42215,4,297,4.2,136,163,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+73,Porsche,Panamera,2018,96929,Gasoline,SUV,Manual,117781,7,299,3.8,28,33,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+74,Hyundai,Santa Fe,2023,36381,Gasoline,Hatchback,Manual,91047,8,463,4.4,29,34,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+75,Volkswagen,Atlas,2023,81936,Electric,Wagon,Automatic,42875,2,318,4.8,103,123,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+76,Porsche,Cayenne,2016,75143,Gasoline,Coupe,Manual,8998,8,428,4.5,18,21,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+77,Kia,Telluride,2019,66592,Hybrid,Wagon,Manual,115060,4,181,4.8,31,37,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+78,Mercedes-Benz,GLC,2019,95302,Gasoline,Wagon,Manual,76398,7,268,4.2,21,25,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+79,Audi,A6,2015,95486,Diesel,Coupe,Manual,85779,2,308,4.5,37,44,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+80,Honda,Civic,2016,44868,Gasoline,Coupe,Automatic,147241,4,460,4.8,35,42,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+81,Mercedes-Benz,C-Class,2018,53500,Diesel,SUV,Automatic,113260,7,152,4.2,15,18,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+82,BMW,M8,2022,41270,Hybrid,Wagon,Manual,141334,5,125,4.4,44,52,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+83,Maserati,Ghibli,2018,96218,Gasoline,Hatchback,Automatic,146072,7,392,4.6,18,21,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+84,Audi,R8,2020,78540,Gasoline,Hatchback,Manual,70882,4,123,4.7,39,46,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+85,BMW,3 Series,2016,94353,Gasoline,Truck,Manual,42844,2,358,4.8,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+86,Tesla,Model X,2018,83469,Electric,SUV,Manual,47948,5,318,4.3,122,146,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+87,Kia,Forte,2021,28638,Diesel,SUV,Automatic,97947,8,345,4.3,35,42,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+88,Mercedes-Benz,S-Class,2024,73617,Diesel,SUV,Automatic,140943,5,264,4.0,28,33,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+89,Audi,A4,2019,86937,Electric,SUV,Automatic,32385,7,235,3.9,115,138,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+90,Audi,Q5,2024,91637,Hybrid,Truck,Automatic,7853,4,159,4.5,38,45,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+91,Honda,Pilot,2019,55497,Hybrid,Hatchback,Automatic,137425,8,371,4.7,56,67,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+92,Maserati,Levante,2016,35750,Hybrid,Hatchback,Manual,90949,8,291,4.2,35,42,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+93,Honda,Pilot,2017,76778,Gasoline,Sedan,Automatic,93857,4,496,4.9,34,40,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+94,Tesla,Model X,2023,101098,Electric,Sedan,Manual,119312,4,456,4.8,140,168,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+95,Honda,Ridgeline,2016,66063,Hybrid,Truck,Automatic,120013,5,161,4.3,44,52,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+96,Ford,Escape,2015,52306,Gasoline,Truck,Manual,4851,5,413,4.6,43,51,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+97,Porsche,Macan,2015,36793,Gasoline,Coupe,Automatic,79831,4,382,4.2,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+98,Porsche,Panamera,2016,77271,Electric,Coupe,Manual,98970,7,529,3.9,118,141,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+99,Hyundai,Elantra,2015,90803,Electric,Hatchback,Automatic,104429,4,399,4.9,109,130,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+100,Mercedes-Benz,E-Class,2016,57917,Gasoline,SUV,Automatic,77474,5,383,4.4,20,24,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+101,Toyota,Tacoma,2023,93447,Electric,Truck,Automatic,58315,2,491,4.8,139,166,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+102,BMW,5 Series,2023,70944,Gasoline,Sedan,Automatic,50787,4,197,4.9,23,27,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+103,BMW,X5,2018,77484,Diesel,Coupe,Automatic,72999,4,320,4.6,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+104,Ford,Bronco,2022,65346,Diesel,Sedan,Automatic,114274,8,496,4.9,27,32,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+105,Audi,Q7,2020,37585,Gasoline,Hatchback,Automatic,87070,8,258,4.9,34,40,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+106,Toyota,Camry,2015,25698,Gasoline,Hatchback,Manual,45403,2,386,4.6,33,39,Performance,https://s3.amazonaws.com/communicate.darwill.com/Image+Uploads/Toyota+Images/2023-toyota-camry-performance-2.JPG
+107,Porsche,Macan,2022,98015,Gasoline,Coupe,Manual,128262,5,390,4.2,41,49,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+108,Ford,Mustang,2018,60386,Hybrid,SUV,Automatic,30358,7,291,3.9,54,64,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+109,Porsche,Macan,2019,91714,Hybrid,Coupe,Automatic,65407,8,359,4.4,59,70,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+110,Volkswagen,Atlas,2023,47361,Diesel,SUV,Manual,136878,7,309,4.2,44,52,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+111,Volkswagen,ID.4,2018,38620,Gasoline,Truck,Automatic,26147,5,438,4.9,34,40,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+112,Maserati,Quattroporte,2024,104168,Electric,Coupe,Manual,140327,2,559,4.1,101,121,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+113,Maserati,Ghibli,2020,64034,Electric,Hatchback,Manual,16596,5,160,4.5,123,147,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+114,Toyota,Tacoma,2023,52056,Electric,Wagon,Manual,148010,8,294,4.3,121,145,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+115,Volkswagen,Tiguan,2017,53207,Gasoline,Wagon,Automatic,30927,4,145,4.2,40,48,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+116,BMW,M8,2020,74755,Diesel,Wagon,Automatic,54127,7,280,4.6,38,45,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+117,Audi,R8,2015,73350,Diesel,Truck,Manual,14017,4,294,4.6,30,36,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+118,Ford,F-150,2024,29427,Diesel,Coupe,Automatic,33947,4,408,5.0,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+119,Mercedes-Benz,S-Class,2022,78121,Hybrid,Coupe,Automatic,48253,4,487,3.9,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+120,Volkswagen,Jetta,2024,28556,Diesel,Wagon,Manual,135150,2,255,4.9,25,30,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+121,Volkswagen,Tiguan,2019,53825,Electric,Sedan,Manual,111667,4,294,4.8,118,141,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+122,Toyota,Tacoma,2021,69678,Hybrid,Hatchback,Automatic,65518,2,492,4.4,42,50,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+123,Maserati,Quattroporte,2020,90568,Electric,Coupe,Automatic,81197,4,295,4.0,118,141,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+124,Kia,Telluride,2019,40529,Gasoline,Hatchback,Automatic,131507,5,153,4.0,18,21,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+125,Volkswagen,Atlas,2023,66886,Diesel,SUV,Automatic,34154,8,420,4.7,44,52,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+126,Hyundai,Palisade,2024,59355,Diesel,Wagon,Automatic,135173,8,431,4.9,19,22,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+127,Kia,Telluride,2022,99660,Electric,SUV,Manual,129220,7,296,4.2,138,165,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+128,Audi,A4,2015,45267,Diesel,SUV,Automatic,94625,5,440,4.5,42,50,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+129,Hyundai,Santa Fe,2019,27014,Gasoline,Sedan,Manual,43651,2,493,4.4,22,26,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+130,Ford,Escape,2021,89023,Diesel,Truck,Manual,30229,4,438,4.2,20,24,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+131,Mercedes-Benz,C-Class,2022,102953,Hybrid,SUV,Automatic,137806,7,156,4.9,54,64,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+132,Audi,R8,2016,80626,Diesel,Sedan,Automatic,6684,5,222,4.4,15,18,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+133,Honda,Civic,2015,50626,Electric,Hatchback,Manual,82415,7,352,4.2,134,160,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+134,Tesla,Model X,2022,62816,Electric,Coupe,Automatic,43737,4,380,4.4,130,156,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+135,Audi,Q5,2022,102230,Electric,Truck,Manual,146959,2,348,4.1,101,121,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+136,Honda,Ridgeline,2024,54322,Electric,Hatchback,Manual,5039,5,251,3.9,112,134,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+137,Audi,Q5,2020,56618,Hybrid,Sedan,Manual,59176,7,385,3.9,37,44,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+138,Audi,e-tron,2016,103918,Electric,Hatchback,Automatic,99680,2,242,4.1,101,121,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+139,Toyota,RAV4,2020,92598,Electric,Wagon,Manual,26065,5,485,4.4,122,146,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+140,Maserati,GranTurismo,2021,53046,Diesel,Truck,Automatic,92330,4,222,4.9,23,27,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+141,Kia,Forte,2018,46920,Gasoline,Hatchback,Manual,37387,4,393,4.2,20,24,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+142,Kia,EV6,2022,27066,Diesel,Wagon,Automatic,27811,8,266,4.4,33,39,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+143,Ford,Explorer,2019,41572,Electric,Sedan,Automatic,114139,7,229,3.9,108,129,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+144,Toyota,Tacoma,2017,58440,Diesel,Wagon,Manual,72686,8,432,4.9,25,30,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+145,Mercedes-Benz,S-Class,2022,49295,Gasoline,Sedan,Automatic,115956,4,148,4.1,39,46,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+146,Mercedes-Benz,S-Class,2023,108480,Electric,Sedan,Manual,48622,4,492,4.2,122,146,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+147,Maserati,GranTurismo,2015,95032,Hybrid,Coupe,Manual,68688,4,314,4.7,42,50,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+148,BMW,3 Series,2021,39827,Hybrid,Hatchback,Automatic,79037,4,225,4.8,35,42,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+149,Volkswagen,Jetta,2023,47759,Diesel,Truck,Manual,68019,4,260,4.8,39,46,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+150,Ford,Ranger,2022,66291,Gasoline,Hatchback,Manual,139612,8,370,4.6,25,30,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+151,Tesla,Model Y,2015,109905,Electric,Truck,Manual,139827,4,425,4.9,100,120,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+152,Maserati,GranTurismo,2024,82916,Gasoline,Hatchback,Manual,71702,5,304,4.7,16,19,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+153,Tesla,Model S,2020,110105,Electric,Hatchback,Manual,128601,8,372,4.9,125,150,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+154,Honda,Accord,2021,45888,Gasoline,Sedan,Manual,82834,4,444,4.4,25,30,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+155,Maserati,Quattroporte,2020,52238,Hybrid,Truck,Automatic,20636,4,417,4.9,39,46,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+156,Audi,Q7,2017,44695,Hybrid,Sedan,Automatic,149270,8,174,3.9,50,60,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+157,BMW,X3,2024,91253,Hybrid,SUV,Automatic,39940,8,408,4.0,58,69,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+158,Maserati,Levante,2019,107865,Electric,SUV,Automatic,113299,5,239,4.1,132,158,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+159,Ford,Ranger,2023,70926,Gasoline,Wagon,Automatic,148282,2,184,4.1,16,19,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+160,Toyota,Supra,2017,30065,Hybrid,Hatchback,Automatic,50126,8,206,4.7,56,67,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+161,Audi,A4,2018,95820,Diesel,Wagon,Manual,4467,4,481,4.8,23,27,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+162,Kia,Forte,2018,36580,Gasoline,Hatchback,Manual,118547,8,244,4.8,22,26,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+163,Mercedes-Benz,S-Class,2017,61906,Gasoline,SUV,Automatic,18685,7,329,4.9,31,37,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+164,Toyota,Tacoma,2016,34061,Electric,Sedan,Automatic,109797,4,213,4.4,118,141,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+165,Hyundai,Tucson,2018,53579,Diesel,SUV,Manual,106692,8,422,3.9,16,19,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+166,Kia,Telluride,2017,38805,Electric,Hatchback,Manual,46108,5,305,4.8,112,134,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+167,Audi,A4,2024,47011,Gasoline,Wagon,Manual,95825,5,180,4.9,32,38,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+168,Ford,Mustang,2018,66130,Diesel,Sedan,Automatic,44278,5,325,4.8,35,42,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+169,Ford,Mustang,2017,35397,Diesel,Coupe,Manual,134092,2,260,4.5,18,21,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+170,Ford,Bronco,2017,59127,Hybrid,Hatchback,Automatic,113958,5,172,4.7,40,48,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+171,Mercedes-Benz,GLC,2015,46352,Hybrid,Wagon,Manual,139902,2,303,4.8,34,40,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+172,Audi,Q7,2024,99445,Diesel,Hatchback,Automatic,141906,7,292,3.9,40,48,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+173,Audi,e-tron,2018,50001,Electric,Sedan,Automatic,51579,8,338,4.9,117,140,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+174,Porsche,Macan,2018,107709,Diesel,Coupe,Automatic,133775,2,444,4.5,25,30,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+175,Volkswagen,Atlas,2018,26497,Gasoline,Wagon,Automatic,132754,5,396,4.8,19,22,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+176,BMW,3 Series,2018,82133,Gasoline,Coupe,Manual,130380,4,584,4.2,37,44,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+177,Toyota,Tacoma,2016,72074,Electric,Sedan,Manual,147427,5,148,4.0,115,138,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+178,Kia,Optima,2022,36295,Diesel,Coupe,Manual,40457,2,288,4.7,21,25,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+179,Toyota,Camry,2018,28616,Hybrid,Truck,Automatic,123483,2,164,4.3,46,55,Long Drive,https://s3.amazonaws.com/communicate.darwill.com/Image+Uploads/Toyota+Images/2023-toyota-camry-performance-2.JPG
+180,Honda,Fit,2020,46401,Electric,SUV,Automatic,122051,5,466,4.0,121,145,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+181,Ford,Explorer,2023,27299,Gasoline,Coupe,Manual,70778,2,230,4.9,40,48,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+182,Kia,Forte,2022,62675,Gasoline,Truck,Automatic,46984,5,187,4.1,33,39,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+183,Porsche,911,2018,63668,Diesel,Coupe,Automatic,103903,2,529,4.8,27,32,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+184,Mercedes-Benz,GLC,2017,53945,Gasoline,Hatchback,Manual,121477,2,424,4.9,17,20,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+185,Hyundai,Sonata,2015,73785,Diesel,SUV,Manual,57287,8,258,4.3,33,39,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+186,BMW,5 Series,2018,71604,Electric,Wagon,Manual,82089,2,355,4.1,105,126,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+187,BMW,3 Series,2020,76337,Electric,Hatchback,Manual,109932,5,382,4.7,115,138,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+188,BMW,3 Series,2015,90374,Gasoline,Hatchback,Automatic,64511,7,372,3.9,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+189,Hyundai,Palisade,2019,67723,Hybrid,Coupe,Manual,91577,4,255,4.3,51,61,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+190,BMW,X5,2022,94560,Gasoline,Wagon,Manual,119959,4,490,4.3,35,42,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+191,Hyundai,Sonata,2020,56300,Hybrid,Truck,Automatic,122702,4,373,4.0,58,69,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+192,Honda,CR-V,2019,46634,Hybrid,Wagon,Automatic,20631,8,293,4.7,54,64,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+193,Audi,e-tron,2015,96082,Diesel,Wagon,Manual,112909,4,253,4.2,15,18,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+194,Kia,Sorento,2015,66330,Diesel,Hatchback,Automatic,54068,7,273,4.5,26,31,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+195,Maserati,GranTurismo,2017,47926,Gasoline,Truck,Manual,39557,5,478,4.3,21,25,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+196,Volkswagen,Tiguan,2023,75808,Diesel,Hatchback,Automatic,2836,7,379,4.0,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+197,Maserati,GranTurismo,2019,77452,Electric,Hatchback,Automatic,131480,7,344,4.5,122,146,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+198,BMW,3 Series,2024,87146,Gasoline,Coupe,Manual,110476,2,302,3.8,17,20,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+199,BMW,5 Series,2017,47015,Hybrid,Hatchback,Automatic,1342,5,493,4.5,51,61,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+200,Hyundai,Tucson,2022,82092,Hybrid,SUV,Automatic,143224,7,403,4.1,39,46,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+201,Hyundai,Tucson,2023,34382,Hybrid,Hatchback,Automatic,98969,2,209,4.2,33,39,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+202,Porsche,Panamera,2024,48157,Hybrid,Coupe,Manual,107579,4,718,3.8,45,54,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+203,Maserati,Quattroporte,2020,45786,Diesel,SUV,Automatic,38725,5,279,4.0,16,19,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+204,Volkswagen,Jetta,2024,82140,Electric,Wagon,Manual,102350,5,173,3.9,102,122,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+205,BMW,3 Series,2023,57955,Hybrid,SUV,Automatic,124017,7,400,4.7,57,68,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+206,BMW,M4,2021,91795,Hybrid,Hatchback,Manual,114068,8,372,4.1,37,44,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+207,Honda,Accord,2018,28125,Gasoline,SUV,Automatic,26804,5,393,4.8,36,43,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+208,Volkswagen,Jetta,2021,57671,Gasoline,Wagon,Automatic,137259,8,290,4.7,35,42,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+209,Ford,F-150,2022,67712,Electric,Truck,Automatic,129122,4,299,4.4,101,121,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+210,Porsche,911,2019,79243,Gasoline,SUV,Automatic,130818,7,639,4.6,41,49,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+211,Hyundai,Santa Fe,2017,78921,Diesel,Hatchback,Manual,145976,8,296,3.8,22,26,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+212,Hyundai,Elantra,2022,35225,Gasoline,SUV,Automatic,134562,8,442,4.5,21,25,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+213,Tesla,Model X,2017,97078,Electric,Truck,Manual,93924,4,362,4.4,120,144,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+214,Porsche,Cayenne,2020,51004,Diesel,Coupe,Automatic,16030,2,520,4.9,22,26,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+215,Honda,Fit,2018,63159,Diesel,Truck,Manual,74918,4,167,4.8,39,46,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+216,Maserati,Ghibli,2021,59232,Hybrid,Wagon,Manual,72913,5,372,4.4,52,62,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+217,Toyota,RAV4,2017,89084,Electric,Coupe,Manual,64105,2,277,4.5,128,153,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+218,Maserati,Ghibli,2020,52845,Gasoline,SUV,Manual,90540,5,250,4.7,21,25,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+219,Kia,Telluride,2017,61014,Electric,Truck,Manual,101285,2,317,4.1,107,128,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+220,Honda,Fit,2017,65977,Electric,Hatchback,Manual,136748,7,470,4.2,129,154,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+221,Honda,Civic,2016,71858,Electric,Coupe,Manual,15181,2,254,4.8,114,136,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+222,Tesla,Model Y,2022,106882,Electric,Hatchback,Automatic,102659,7,478,4.3,116,139,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+223,Kia,Forte,2022,66429,Hybrid,Truck,Automatic,20049,2,320,4.1,58,69,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+224,Mercedes-Benz,G-Class,2018,65148,Gasoline,Wagon,Manual,126630,8,416,4.0,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+225,Ford,Bronco,2016,70475,Gasoline,Coupe,Automatic,39924,4,336,4.4,22,26,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+226,Mercedes-Benz,S-Class,2024,73474,Gasoline,Coupe,Manual,98067,4,533,4.4,17,20,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+227,BMW,X3,2018,59626,Gasoline,SUV,Manual,68660,8,292,4.4,33,39,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+228,Audi,e-tron,2015,88784,Electric,Truck,Automatic,50489,4,430,4.7,121,145,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+229,Porsche,Taycan,2020,75007,Gasoline,Coupe,Manual,43686,2,591,4.8,33,39,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+230,Volkswagen,Tiguan,2024,72747,Electric,Coupe,Automatic,62079,2,267,5.0,139,166,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+231,Tesla,Model Y,2018,57187,Electric,Sedan,Automatic,6877,8,307,4.9,122,146,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+232,Volkswagen,ID.4,2019,45536,Gasoline,Wagon,Manual,53520,8,480,4.9,17,20,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+233,Porsche,Taycan,2020,88681,Diesel,Sedan,Manual,63865,7,445,4.9,44,52,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+234,Maserati,Levante,2024,46472,Hybrid,SUV,Manual,101933,7,361,4.0,34,40,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+235,Mercedes-Benz,S-Class,2024,78709,Hybrid,Wagon,Manual,76195,4,312,4.3,59,70,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+236,Tesla,Model 3,2019,87751,Electric,Truck,Manual,31687,5,380,4.5,104,124,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+237,Toyota,Supra,2015,74286,Electric,Hatchback,Automatic,23085,4,382,3.9,139,166,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+238,BMW,M8,2019,99724,Diesel,Sedan,Automatic,93544,4,155,3.8,15,18,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+239,BMW,X3,2015,73096,Hybrid,SUV,Automatic,112233,8,263,4.3,31,37,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+240,Volkswagen,Tiguan,2022,68605,Diesel,SUV,Manual,116523,8,240,4.8,38,45,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+241,Maserati,Quattroporte,2023,90187,Gasoline,Sedan,Automatic,2955,5,486,4.0,24,28,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+242,Tesla,Model X,2021,72200,Electric,Truck,Manual,138272,5,372,4.5,124,148,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+243,Audi,A6,2016,94303,Diesel,Sedan,Manual,21434,8,241,4.5,45,54,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+244,Honda,Accord,2017,52114,Electric,Truck,Manual,123083,5,413,4.7,134,160,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+245,Kia,Telluride,2021,47468,Electric,Truck,Automatic,65509,2,205,4.8,103,123,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+246,Kia,Sorento,2018,75652,Diesel,Coupe,Manual,46524,2,494,4.0,41,49,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+247,Porsche,Macan,2023,61491,Diesel,Coupe,Manual,70341,5,503,4.3,25,30,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+248,Volkswagen,Atlas,2023,68206,Hybrid,Coupe,Manual,45963,4,388,4.5,57,68,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+249,Maserati,Quattroporte,2022,57400,Hybrid,Sedan,Manual,24440,7,393,3.8,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+250,Mercedes-Benz,GLC,2019,71131,Diesel,Wagon,Manual,24825,2,495,5.0,28,33,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+251,Hyundai,Elantra,2015,29683,Hybrid,Truck,Manual,73950,4,461,4.9,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+252,Porsche,Macan,2020,76716,Hybrid,Coupe,Manual,44334,5,580,4.8,40,48,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+253,Porsche,Macan,2024,68385,Diesel,Coupe,Automatic,25221,2,461,4.8,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+254,Toyota,Corolla,2016,31259,Hybrid,Truck,Automatic,76720,5,494,4.3,47,56,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+255,Maserati,Levante,2021,99892,Diesel,Sedan,Automatic,119015,4,409,4.2,21,25,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+256,Mercedes-Benz,S-Class,2015,109407,Electric,SUV,Manual,140951,8,347,4.1,135,162,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+257,Mercedes-Benz,C-Class,2021,93558,Hybrid,Coupe,Manual,66722,4,238,4.6,43,51,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+258,Ford,Bronco,2020,35199,Diesel,SUV,Manual,59497,8,381,4.4,43,51,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+259,Maserati,Ghibli,2021,62045,Electric,Hatchback,Manual,121957,2,351,4.8,127,152,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+260,Honda,Ridgeline,2020,45319,Hybrid,Wagon,Automatic,108534,4,303,3.8,41,49,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+261,Tesla,Model S,2018,102429,Electric,Truck,Manual,137872,2,316,4.8,131,157,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+262,Volkswagen,Tiguan,2023,24024,Gasoline,Wagon,Automatic,12594,4,425,5.0,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+263,Mercedes-Benz,GLC,2018,68203,Diesel,Wagon,Automatic,5768,4,429,4.4,19,22,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+264,Volkswagen,Passat,2019,62999,Hybrid,SUV,Manual,129478,7,335,4.2,51,61,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+265,Honda,Pilot,2019,19401,Diesel,Sedan,Automatic,120391,7,170,3.8,37,44,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+266,Mercedes-Benz,C-Class,2024,81816,Diesel,Truck,Manual,4785,5,303,4.6,15,18,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+267,Tesla,Model S,2017,78894,Electric,Coupe,Manual,28049,4,355,3.9,121,145,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+268,Ford,Ranger,2019,103233,Electric,SUV,Manual,45612,5,357,4.9,111,133,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+269,Ford,Explorer,2021,58343,Gasoline,Sedan,Manual,44473,8,152,4.8,23,27,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+270,Porsche,Macan,2023,99894,Hybrid,Coupe,Manual,16432,7,501,4.0,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+271,Kia,EV6,2020,42287,Hybrid,Wagon,Manual,95822,8,379,4.0,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+272,Maserati,Levante,2023,106291,Gasoline,Truck,Automatic,148627,4,178,4.4,18,21,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+273,Volkswagen,Golf,2017,34513,Diesel,Wagon,Manual,52802,5,154,3.9,20,24,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+274,Kia,EV6,2019,41189,Electric,SUV,Automatic,25999,7,366,4.1,116,139,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+275,Kia,Sportage,2018,39361,Hybrid,Coupe,Manual,43129,2,553,4.8,33,39,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+276,Honda,Ridgeline,2017,40906,Electric,Coupe,Manual,8086,4,464,4.2,115,138,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+277,Volkswagen,Jetta,2020,46615,Diesel,Hatchback,Manual,292,2,192,4.3,18,21,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+278,Audi,Q5,2020,86497,Electric,SUV,Automatic,132830,8,165,4.2,133,159,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+279,Porsche,Cayenne,2019,44680,Hybrid,Sedan,Automatic,4976,8,344,4.7,57,68,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+280,Ford,Ranger,2017,80512,Gasoline,SUV,Manual,16301,8,166,4.1,29,34,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+281,Porsche,911,2021,81635,Hybrid,Sedan,Automatic,61127,5,546,3.8,31,37,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+282,BMW,5 Series,2022,100497,Diesel,Truck,Automatic,2241,4,214,5.0,20,24,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+283,Audi,Q7,2018,76047,Hybrid,SUV,Manual,95758,8,231,3.9,60,72,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+284,Ford,F-150,2020,79509,Diesel,Coupe,Automatic,49483,4,520,4.7,26,31,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+285,Tesla,Model X,2023,111277,Electric,SUV,Automatic,117607,7,172,4.1,140,168,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+286,Hyundai,Tucson,2022,50786,Electric,Wagon,Automatic,8893,2,356,4.9,105,126,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+287,Porsche,Taycan,2020,72966,Diesel,Coupe,Manual,93667,5,361,4.0,42,50,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+288,Tesla,Model S,2018,114402,Electric,Truck,Manual,54014,4,339,4.6,115,138,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+289,Volkswagen,Jetta,2017,21965,Hybrid,Wagon,Manual,120145,2,227,4.2,54,64,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+290,Tesla,Model X,2024,91105,Electric,Wagon,Automatic,19932,7,323,4.1,134,160,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+291,Porsche,Taycan,2015,43971,Gasoline,Coupe,Automatic,71613,2,617,4.3,18,21,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+292,Maserati,Quattroporte,2022,91805,Electric,Coupe,Manual,58923,2,433,4.0,116,139,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+293,Hyundai,Palisade,2016,54731,Electric,Sedan,Manual,71154,5,312,4.9,134,160,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+294,BMW,X5,2022,46445,Gasoline,Sedan,Automatic,131412,2,287,4.0,29,34,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+295,Tesla,Model Y,2015,94869,Electric,Truck,Manual,116035,4,203,4.9,101,121,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+296,BMW,X3,2016,36454,Diesel,Coupe,Manual,19821,2,578,4.8,39,46,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+297,Volkswagen,Passat,2020,57489,Diesel,SUV,Automatic,11935,5,240,4.7,39,46,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+298,Ford,F-150,2021,29885,Hybrid,Truck,Automatic,57495,4,252,4.5,57,68,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+299,Mercedes-Benz,GLC,2022,56699,Electric,Hatchback,Automatic,17482,8,140,4.8,130,156,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+300,Mercedes-Benz,E-Class,2019,82332,Hybrid,Coupe,Manual,74134,4,594,4.6,34,40,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+301,Toyota,Camry,2015,53297,Electric,Wagon,Automatic,89124,5,144,4.4,131,157,Family,https://s3.amazonaws.com/communicate.darwill.com/Image+Uploads/Toyota+Images/2023-toyota-camry-performance-2.JPG
+302,Toyota,Tacoma,2016,67984,Hybrid,Truck,Manual,105183,2,422,4.5,42,50,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+303,Volkswagen,Golf,2018,35075,Hybrid,Hatchback,Manual,134488,4,437,4.3,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+304,Ford,Explorer,2017,81682,Electric,Truck,Manual,37366,4,222,4.0,105,126,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+305,Toyota,Camry,2021,47526,Hybrid,Sedan,Automatic,7003,7,234,4.6,32,38,City,https://s3.amazonaws.com/communicate.darwill.com/Image+Uploads/Toyota+Images/2023-toyota-camry-performance-2.JPG
+306,Porsche,Macan,2024,54919,Hybrid,SUV,Automatic,56941,8,577,3.8,38,45,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+307,Volkswagen,ID.4,2022,52830,Gasoline,Truck,Automatic,28179,2,280,3.9,21,25,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+308,Kia,Optima,2021,48169,Electric,Coupe,Manual,140684,4,388,4.6,104,124,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+309,Kia,Telluride,2016,69984,Hybrid,Truck,Manual,71898,2,342,4.3,38,45,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+310,Porsche,Panamera,2019,101647,Diesel,Coupe,Automatic,50851,4,384,4.8,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+311,Audi,R8,2017,77581,Hybrid,Coupe,Manual,133141,4,230,4.1,52,62,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+312,Toyota,Corolla,2018,79123,Electric,Coupe,Manual,147903,2,514,4.1,118,141,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+313,Hyundai,Tucson,2016,59869,Electric,SUV,Automatic,50008,8,323,4.3,123,147,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+314,Toyota,Prius,2018,46133,Electric,Truck,Automatic,68452,4,205,4.6,136,163,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+315,Toyota,Tacoma,2020,68567,Hybrid,Truck,Automatic,90473,5,157,4.2,35,42,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+316,Honda,CR-V,2016,82063,Gasoline,Truck,Manual,53481,4,500,4.2,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+317,BMW,X5,2018,39446,Hybrid,Wagon,Manual,140085,2,146,4.3,59,70,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+318,Volkswagen,Tiguan,2019,34967,Electric,Sedan,Manual,102452,4,323,4.2,126,151,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+319,Mercedes-Benz,GLC,2018,109885,Electric,SUV,Automatic,67810,5,454,4.7,136,163,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+320,Mercedes-Benz,C-Class,2019,83730,Hybrid,SUV,Manual,106102,7,326,4.9,33,39,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+321,Kia,Sportage,2021,69066,Electric,Truck,Automatic,6999,2,169,4.6,112,134,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+322,BMW,3 Series,2018,79373,Electric,Wagon,Automatic,145422,8,161,4.1,120,144,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+323,Maserati,Quattroporte,2024,45971,Gasoline,Coupe,Automatic,95963,2,395,4.5,45,54,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+324,Mercedes-Benz,E-Class,2016,91766,Electric,Hatchback,Automatic,45503,8,352,4.1,119,142,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+325,Porsche,911,2019,88057,Gasoline,Coupe,Manual,53372,8,527,4.4,34,40,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+326,Volkswagen,ID.4,2016,69467,Electric,Wagon,Automatic,53213,8,283,4.2,102,122,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+327,Maserati,GranTurismo,2016,68120,Gasoline,SUV,Manual,13000,5,385,3.9,39,46,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+328,Maserati,GranTurismo,2015,66264,Gasoline,SUV,Automatic,50860,8,274,4.3,41,49,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+329,Ford,Mustang,2022,34027,Hybrid,Hatchback,Manual,41310,2,205,4.1,51,61,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+330,Kia,Sportage,2022,48019,Hybrid,Wagon,Automatic,92907,7,255,4.3,47,56,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+331,Volkswagen,Jetta,2019,50395,Gasoline,Coupe,Manual,62193,4,283,4.5,20,24,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+332,Audi,R8,2020,108323,Electric,Truck,Manual,21683,4,323,4.0,121,145,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+333,Toyota,Tacoma,2020,84095,Electric,Truck,Manual,37595,4,385,3.9,126,151,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+334,Tesla,Model X,2020,62641,Electric,Wagon,Automatic,133787,8,459,3.8,102,122,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+335,Ford,Escape,2020,80734,Electric,Sedan,Automatic,1993,8,491,4.8,105,126,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+336,Porsche,911,2023,73814,Gasoline,Coupe,Automatic,52,8,355,4.4,32,38,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+337,Maserati,Ghibli,2019,73840,Diesel,SUV,Automatic,65737,7,159,4.3,41,49,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+338,Hyundai,Sonata,2018,88095,Gasoline,Truck,Automatic,132796,2,232,4.2,43,51,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+339,Volkswagen,Atlas,2015,46912,Diesel,Sedan,Manual,118939,5,498,3.9,29,34,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+340,Honda,CR-V,2022,58802,Diesel,Coupe,Automatic,141841,2,569,4.4,19,22,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+341,Hyundai,Tucson,2021,81475,Hybrid,Truck,Automatic,91693,2,371,3.9,34,40,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+342,Volkswagen,ID.4,2018,42736,Hybrid,Sedan,Manual,115193,4,443,4.2,35,42,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+343,Maserati,GranTurismo,2024,36304,Gasoline,Hatchback,Manual,149370,2,220,4.7,17,20,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+344,Honda,Accord,2015,96737,Electric,SUV,Automatic,136049,5,341,4.2,123,147,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+345,Hyundai,Palisade,2017,84928,Electric,Wagon,Manual,72432,2,437,4.9,102,122,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+346,Ford,Escape,2023,56200,Diesel,Truck,Automatic,126539,2,271,3.8,24,28,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+347,Mercedes-Benz,E-Class,2015,77591,Diesel,Sedan,Manual,95044,4,362,4.3,29,34,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+348,Maserati,Levante,2020,56555,Diesel,SUV,Automatic,72993,7,224,4.7,40,48,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+349,Maserati,GranTurismo,2015,51720,Gasoline,SUV,Manual,7957,7,476,3.8,42,50,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+350,Kia,Sorento,2021,24305,Hybrid,Coupe,Automatic,102144,2,429,4.0,44,52,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+351,Ford,Bronco,2021,89170,Hybrid,SUV,Automatic,140635,7,151,4.9,30,36,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+352,Toyota,RAV4,2016,15490,Diesel,Wagon,Manual,124501,7,463,5.0,26,31,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+353,Audi,e-tron,2024,56196,Gasoline,Coupe,Automatic,124169,4,277,4.5,26,31,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+354,Maserati,Quattroporte,2023,75627,Hybrid,Hatchback,Manual,136146,7,342,4.9,52,62,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+355,Kia,Telluride,2021,91938,Electric,Wagon,Automatic,91263,2,279,4.8,124,148,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+356,Maserati,Levante,2017,95630,Gasoline,SUV,Manual,76507,8,314,4.3,41,49,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+357,Mercedes-Benz,E-Class,2019,94266,Hybrid,Coupe,Manual,132124,4,325,4.0,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+358,Kia,Forte,2017,57108,Diesel,Coupe,Manual,135410,2,320,4.8,21,25,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+359,Volkswagen,Atlas,2022,49260,Hybrid,Truck,Automatic,137420,4,449,4.0,43,51,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+360,Ford,Ranger,2019,23910,Gasoline,Sedan,Automatic,114877,5,125,5.0,39,46,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+361,Porsche,911,2023,78492,Electric,Coupe,Manual,22829,4,636,4.5,111,133,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+362,Maserati,Quattroporte,2021,59012,Diesel,Coupe,Automatic,41754,2,359,4.7,36,43,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+363,Porsche,911,2021,74561,Diesel,Coupe,Manual,52184,5,502,4.6,27,32,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+364,Porsche,Taycan,2015,96245,Electric,Coupe,Manual,103102,2,532,4.1,113,135,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+365,Porsche,Panamera,2019,79296,Diesel,SUV,Automatic,134891,7,372,4.6,19,22,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+366,Ford,Mustang,2016,55972,Hybrid,SUV,Manual,28399,7,404,4.4,35,42,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+367,Maserati,Quattroporte,2018,63055,Diesel,Sedan,Manual,65600,7,404,5.0,30,36,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+368,Mercedes-Benz,G-Class,2015,52340,Diesel,Truck,Automatic,10217,4,435,4.8,19,22,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+369,Maserati,Levante,2017,56233,Hybrid,Truck,Automatic,25808,5,196,4.2,42,50,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+370,BMW,X3,2021,47218,Hybrid,Coupe,Automatic,20614,2,486,3.8,40,48,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+371,Honda,Ridgeline,2023,40670,Diesel,Truck,Automatic,134279,2,459,5.0,39,46,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+372,BMW,X5,2020,101491,Gasoline,Truck,Automatic,50940,4,352,4.8,24,28,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+373,Mercedes-Benz,G-Class,2015,35452,Diesel,Hatchback,Automatic,149242,5,440,4.4,40,48,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+374,Mercedes-Benz,S-Class,2018,92100,Gasoline,Hatchback,Manual,45588,7,460,3.9,39,46,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+375,Toyota,Corolla,2017,70084,Electric,Sedan,Manual,54571,2,194,4.2,126,151,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+376,Kia,EV6,2018,71995,Hybrid,Coupe,Automatic,68734,2,581,3.8,47,56,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+377,Kia,Telluride,2024,64526,Electric,Coupe,Manual,38856,2,337,3.9,127,152,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+378,Volkswagen,Passat,2021,65141,Hybrid,Coupe,Automatic,94233,2,232,4.4,54,64,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+379,BMW,X3,2021,83518,Gasoline,Wagon,Manual,61392,4,317,4.9,33,39,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+380,Maserati,Levante,2018,87605,Diesel,Hatchback,Automatic,94138,8,130,4.2,32,38,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+381,Toyota,Highlander,2023,71895,Gasoline,Sedan,Manual,3448,8,338,4.3,17,20,Long Drive,https://www.usnews.com/object/image/0000018c-5f1d-dc6c-aded-ffbdeb930000/https-cars-dms-usnews-com-static-uploads-images-auto-custom-15134-original-2023-toyota-highlander-angular-front-1.jpg?update-time=1690219870000&size=responsiveGallery
+382,Ford,Mustang,2016,55556,Gasoline,Hatchback,Automatic,26051,7,499,4.4,37,44,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+383,Ford,Ranger,2020,92613,Electric,Sedan,Manual,110459,4,341,4.3,100,120,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+384,Porsche,Cayenne,2023,56835,Diesel,Coupe,Manual,12266,7,604,4.2,39,46,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+385,Maserati,Ghibli,2018,91802,Hybrid,Truck,Manual,149121,4,387,4.2,40,48,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+386,Mercedes-Benz,G-Class,2020,52041,Diesel,Sedan,Manual,30701,7,175,4.0,39,46,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+387,Maserati,GranTurismo,2020,81824,Electric,Hatchback,Manual,92936,5,313,4.8,112,134,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+388,Toyota,Highlander,2018,79353,Diesel,Wagon,Automatic,14701,2,341,4.7,27,32,Performance,https://www.usnews.com/object/image/0000018c-5f1d-dc6c-aded-ffbdeb930000/https-cars-dms-usnews-com-static-uploads-images-auto-custom-15134-original-2023-toyota-highlander-angular-front-1.jpg?update-time=1690219870000&size=responsiveGallery
+389,Volkswagen,Passat,2021,96599,Electric,Truck,Automatic,145914,2,500,4.2,136,163,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+390,Toyota,Tacoma,2015,29452,Diesel,Coupe,Manual,102669,2,297,4.9,27,32,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+391,Porsche,Macan,2020,68442,Hybrid,Sedan,Manual,56654,2,611,4.7,57,68,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+392,Maserati,GranTurismo,2015,50096,Hybrid,Wagon,Automatic,106161,2,132,4.6,40,48,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+393,Audi,R8,2019,97088,Electric,Truck,Manual,61331,5,218,4.6,116,139,Off-road,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+394,Ford,Mustang,2017,17594,Hybrid,Sedan,Automatic,29901,4,151,4.9,46,55,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+395,Kia,Sorento,2021,49052,Electric,SUV,Manual,27055,5,271,4.9,114,136,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+396,Honda,Accord,2016,78955,Diesel,Sedan,Automatic,26780,2,207,4.4,33,39,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+397,Kia,Optima,2016,72774,Hybrid,Sedan,Manual,136227,7,251,4.4,40,48,Family,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+398,Maserati,Quattroporte,2019,75623,Diesel,Sedan,Automatic,130816,7,257,4.4,44,52,Long Drive,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+399,Ford,Bronco,2020,59223,Diesel,Sedan,Manual,26281,4,135,4.4,19,22,City,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
+400,Maserati,Levante,2023,62204,Electric,Sedan,Manual,20496,8,396,4.5,128,153,Performance,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=600
